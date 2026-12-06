@@ -8,7 +8,7 @@
 
 Building practical intelligent systems, exploring data, and turning ideas into working software.
 
-<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/cat-coffee.svg" width="100%" alt="Animated pixel-art cat taking a coffee break at its coding desk" />
+<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/cat-coffee.gif" width="100%" alt="Animated pixel-art cat taking a coffee break at its coding desk" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nuespringramalimarouane-prog)
 [![Repositories](https://img.shields.io/badge/Projects-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/nuespringramalimarouane-prog?tab=repositories)
