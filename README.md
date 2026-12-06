@@ -4,9 +4,9 @@
 
 # Marouane Ramali
 
-**Computer Science & Big Data Student · AI / Machine Learning · Software Development**
-
-Building practical intelligent systems, exploring data, and turning ideas into working software.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Computer+Science+%26+Big+Data+Student;AI+%26+Machine+Learning+Enthusiast;Building+with+Python+%26+JavaScript;Data+Science+%7C+Software+Development" alt="Typing animation: Computer Science and Big Data student, AI and Machine Learning, Python and JavaScript, Data Science and Software Development" />
+</a>
 
 <img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/cat-coffee.gif" width="100%" alt="Animated pixel-art cat taking a coffee break at its coding desk" />
 
