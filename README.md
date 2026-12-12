@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/assets/banner.svg" width="100%" alt="Marouane Ramali - Computer Science and Big Data student" />
+<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/banner.svg" width="100%" alt="Marouane Ramali - Computer Science and Big Data student" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=22E58A&center=true&vCenter=true&width=720&lines=Computer+Science+%26+Big+Data+Student;AI+%26+Machine+Learning+Enthusiast;Building+with+Python+%26+JavaScript;Data+Science+%7C+Software+Development" alt="Typing animation" />
