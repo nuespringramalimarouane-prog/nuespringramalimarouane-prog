@@ -20,7 +20,7 @@
 ## `> whoami`
 
 > **A developer who builds with data.**
-> I'm a Computer Science & Big Data student focused on AI, Machine Learning, Data Science and Software Development. I like understanding algorithms from the foundations, then shipping them inside real apps that connect data-driven backends to modern interfaces.
+> I'm a Computer Science & AI student focused on AI, Machine Learning, Data Science and Software Development. I like understanding algorithms from the foundations, then shipping them inside real apps that connect data-driven backends to modern interfaces.
 
 <table>
   <tr>
