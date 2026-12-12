@@ -38,6 +38,7 @@
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=nuespringramalimarouane-prog&show_icons=true&hide_border=true&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&border_radius=14&count_private=true&include_all_commits=true" alt="GitHub stats" />
+
 <img height="170" src="https://streak-stats.demolab.com?user=nuespringramalimarouane-prog&background=0b0f14&ring=22e58a&fire=22e58a&currStreakLabel=22e58a&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=1f2a33&border_radius=14&hide_border=true" alt="Contribution streak" />
 
 </div>
