@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nuespringramalimarouane-prog&bg_color=0b0f14&color=22e58a&line=22e58a&point=ffffff&area=true&area_color=22e58a&hide_border=true&title_color=22e58a&radius=14" width="100%" alt="Contribution activity graph" />
+<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/snake.svg" width="100%" alt="Contribution activity graph" />
 
 </div>
 
