@@ -1,0 +1,84 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # every day at 03:00 UTC
+  workflow_dispatch:       # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create output folder
+        run: mkdir -p profile
+
+      - name: Stats card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&hide_border=true&border_radius=14
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Top languages card
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=donut&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&hide_border=true&border_radius=14
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Repo card - churn-intelligence
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=churn-intelligence&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&hide_border=true&border_radius=14
+          path: profile/pin-churn.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Repo card - Hotel-Booking-Cancellation-Prediction
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Hotel-Booking-Cancellation-Prediction&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&hide_border=true&border_radius=14
+          path: profile/pin-hotel.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Repo card - Logistic-Regression-from-scratch
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Logistic-Regression-from-scratch&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&hide_border=true&border_radius=14
+          path: profile/pin-logreg.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Repo card - perceptron-from-scratch
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=perceptron-from-scratch&bg_color=0b0f14&title_color=22e58a&icon_color=22e58a&text_color=c9d1d9&ring_color=22e58a&hide_border=true&border_radius=14
+          path: profile/pin-perceptron.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Contribution snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?color_snake=#e6edf3&color_dots=#161b22,#0e4429,#006d32,#26a641,#22e58a
+
+      - name: Commit generated files
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update profile cards" || echo "Nothing to commit"
+          git push
