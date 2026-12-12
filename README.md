@@ -98,6 +98,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/assets/footer.svg" width="100%" alt="Data-Driven. Modern. Clean. Always learning. Always building." />
+<img src="https://raw.githubusercontent.com/nuespringramalimarouane-prog/nuespringramalimarouane-prog/main/footer.svg" width="100%" alt="Data-Driven. Modern. Clean. Always learning. Always building." />
 
 </div>
