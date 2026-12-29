@@ -48,7 +48,8 @@ My objective is to become an AI Engineer capable of designing, developing, evalu
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nuespringramalimarouane-prog&show_icons=true&hide_border=true&bg_color=181818&title_color=D8FF54&icon_color=C575F8&text_color=FFFFFF&ring_color=D8FF54&border_radius=14&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=nuespringramalimarouane-prog&show_icons=true&hide_border=true&bg_color=181818&title_color=D8FF54&icon_color=C575F8&text_color=FFFFFF&ring_color=D8FF54&border_radius=14&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+<br/>
 <img height="170" src="https://streak-stats.demolab.com?user=nuespringramalimarouane-prog&background=181818&ring=D8FF54&fire=D8FF54&currStreakLabel=D8FF54&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C575F8&dates=C575F8&stroke=181818&border_radius=14&hide_border=true" alt="Contribution streak" />
 
 </div>
